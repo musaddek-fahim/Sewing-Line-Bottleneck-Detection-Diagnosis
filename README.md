@@ -5,7 +5,7 @@
 **Which operation is choking the line, and why?**
 An end-to-end analytics project on a garment sewing line: Excel → SQL → Python → Tableau → Report.
 
-[📊 Live Dashboard]([(https://public.tableau.com/app/profile/mir.al.musaddek.fahim/viz/LINE-01_Sewing_Bottleneck_Dashboard/LINE-01SewingBottleneckAnalysis5-DayStudy1)]) · [📄 Full Report (PDF)](report/LINE-01_Sewing_Bottleneck_Report.pdf) · [🗃️ SQL](sql/sewing_line_analysis.sql)
+[📊 Live Dashboard](https://public.tableau.com/app/profile/mir.al.musaddek.fahim/viz/LINE-01_Sewing_Bottleneck_Dashboard/LINE-01SewingBottleneckAnalysis5-DayStudy1) · [📄 Full Report (PDF)](report/LINE-01_Sewing_Bottleneck_Report.pdf) · [🗃️ SQL](sql/sewing_line_analysis.sql)
 
 </div>
 
